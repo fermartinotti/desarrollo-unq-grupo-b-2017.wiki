@@ -11,8 +11,7 @@ _Dudas DG:_
 - El servicio puede tener una web y un facebook, o solo uno de ellos ??
 
 - En menú, no se como implementar esto: Turnos/Horarios​ de entrega/Envio, se me ocurren estas variantes:
-
-- Simplemente sea una lista de horarios
-
-- Crear una clase abstracta, "TIPO de ENTREGA", de las cuales desprendan 3 subclases: "Turno", "Horario de entrega", "Envio", ver uml
+     1. Simplemente sea una lista de horarios
+     2. Crear una clase abstracta, "TIPO de ENTREGA", de las cuales desprendan 3 subclases: "Turno", "Horario de entrega", 
+     "Envio", ver uml
 
